@@ -49,6 +49,7 @@ GRANT DROP ANY MATERIALIZED VIEW TO XXX;</pre>
 <li>全量迁移</li>
 <li>增量迁移</li>
 </ol>
+<p><img alt="" src="http://dl2.iteye.com/upload/attachment/0115/4511/10c4fa4c-bf44-31e5-b511-b1976d1d7669.png"><br> </p>
 <p>过程描述：</p>
 <ol>
 <li>增量数据收集 (创建oracle表的增量物化视图)</li>
@@ -84,6 +85,15 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <table>
 <tbody>
 <tr>
+<th class='confluenceTh'> 参数名字 </th>
+<th class='confluenceTh'> 参数说明 </th>
+<th class='confluenceTh'> 默认值 </th>
+</tr>
+<tr>
+<th class='confluenceTh'> 数据库配置相关 </th>
+<th class='confluenceTh'>&nbsp;</th>
+<th class='confluenceTh'>&nbsp;</th>
+</tr>
 <td>yugong.database.source.username&nbsp;<br />yugong.database.source.password&nbsp;<br />yugong.database.source.type&nbsp;<br />yugong.database.source.url&nbsp;<br />yugong.database.source.encode&nbsp;</td>
 <td>源数据库的相关账户和链接信息&nbsp;<br />driver url 示例：&nbsp;<br />1. &nbsp;ORACLE :&nbsp;jdbc:oracle:thin:@10.20.144.29:1521:ointest&nbsp;<br />2. &nbsp;MYSQL :&nbsp;jdbc:mysql://10.20.144.34:3306/test</td>
 <td>encode默认为UTF-8，其他无默认值</td>
@@ -154,6 +164,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <td>false</td>
 </tr>
 <tr>
+<th class='confluenceTh'> extractor配置相关 </th>
+<th class='confluenceTh'>&nbsp;</th>
+<th class='confluenceTh'>&nbsp;</th>
+</tr>
+<tr>
 <td>yugong.extractor.dump&nbsp;</td>
 <td>是否记录extractor提取到的所有数据</td>
 <td>false</td>
@@ -184,6 +199,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <td>如果需迁移table数 &gt; table.concurrent.size，则默认为3&nbsp;<br />如果需迁移table数 &lt;=&nbsp;table.concurrent.size，则默认为-1</td>
 </tr>
 <tr>
+<th class='confluenceTh'> applier配置相关 </th>
+<th class='confluenceTh'>&nbsp;</th>
+<th class='confluenceTh'>&nbsp;</th>
+</tr>
+<tr>
 <td>yugong.applier.dump&nbsp;</td>
 <td>是否记录applier提取到的所有数据</td>
 <td>false</td>
@@ -197,6 +217,11 @@ drwxr-xr-x 2 jianghang jianghang   48 2013-09-29 11:57 logs</pre>
 <td>yugong.applier.concurrent.size&nbsp;</td>
 <td>允许并行处理的线程数，需要先开启concurrent.enable该参数才会生效</td>
 <td>20</td>
+</tr>
+<tr>
+<th class='confluenceTh'> 统计和报警 </th>
+<th class='confluenceTh'>&nbsp;</th>
+<th class='confluenceTh'>&nbsp;</th>
 </tr>
 <tr>
 <td>yugong.stat.print.interval&nbsp;</td>
@@ -435,7 +460,7 @@ public class YugongExampleOracleDataTranslator extends AbstractDataTranslator im
 <div>&nbsp;<strong>特别注意</strong><br />如果全量模式运行过程中，源库有变化时，不能保证源库最近变化的数据能同步到目标表，这时需要配合增量模式. 具体操作就是：在运行全量模式之前，先开启增量模式的记录日志功能，然后开启全量模式，完成后，再将最近变化的数据通过增量模式同步到目标表</div>
 <h3>增量模式(INC)</h3>
 <p>全量模式，顾名思议即为对源表增量变化的数据插入目标表，增量模式依赖记录日志功能.<br />目前增量模式的记录日志功能，是通过oracle的物化视图功能。</p>
-<div>&nbsp;<strong>创建物化视图</strong><br />CREATE MATERIALIZED VIEW LOG ON ${tableName} with primary key.</div>
+<div>&nbsp;<strong>创建物化视图</strong><br /><pre name="code" class="java">CREATE MATERIALIZED VIEW LOG ON ${tableName} with primary key.</pre></div>
 <div>&nbsp;
 <ul>
 <li>运行增量模式之前，需要先开启记录日志的功能，即预先创建物化视图. 特别是配合全量模式时，创建物化视图的时间点要早于运行全量之前，这样才可以保证数据能全部同步到目标表</li>
