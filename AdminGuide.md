@@ -1,4 +1,33 @@
-
+<div class="iteye-blog-content-contain" style="font-size: 14px;">
+<ul>
+<li><a href="#%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82">环境要求</a></li>
+<ul>
+<li><a  href="#%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F">操作系统</a></li>
+<li><a  href="#%E6%95%B0%E6%8D%AE%E5%BA%93">数据库</a></li>
+</ul>
+<ul >
+<li><a  href="#%E8%BF%81%E7%A7%BB%E6%96%B9%E6%A1%88">迁移方案</a></li>
+<li><a  href="#%E9%83%A8%E7%BD%B2">部署</a></li>
+<ul >
+<li><a  href="#%E4%B8%8B%E8%BD%BD">下载</a></li>
+<li><a  href="#%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84">目录结构</a></li>
+<li><a  href="#%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE">修改配置</a></li>
+<li><a  href="#%E5%90%AF%E5%8A%A8%E5%81%9C%E6%AD%A2">启动停止</a></li>
+<li><a  href="#%E6%9F%A5%E7%9C%8B%E6%97%A5%E5%BF%97">查看日志</a></li>
+<li><a  href="#%E5%88%87%E6%8D%A2%E6%B5%81%E7%A8%8B">切换流程</a></li>
+<li><a  href="#%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E8%BD%AC%E6%8D%A2">自定义数据转换</a></li>
+<li><a  href="#%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D">运行模式详细介绍</a></li>
+<ul >
+<li><a  href="#mark%E6%A8%A1%E5%BC%8Fmark">MARK模式(MARK)</a></li>
+<li><a  href="#clear%E6%A8%A1%E5%BC%8Fclear">CLEAR模式(CLEAR)</a></li>
+<li><a  href="#%E5%85%A8%E9%87%8F%E6%A8%A1%E5%BC%8Ffull">全量模式(FULL)</a></li>
+<li><a  href="#%E5%A2%9E%E9%87%8F%E6%A8%A1%E5%BC%8Finc">增量模式(INC)</a></li>
+<li><a  href="#%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8Fall">自动模式(ALL)</a></li>
+<li><a  href="#%E5%AF%B9%E6%AF%94%E6%A8%A1%E5%BC%8Fcheck">对比模式(CHECK)</a></li>
+</ul>
+</ul>
+</ul>
+</ul>
 <hr />
 <h1><a name="%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82"></a>环境要求</h1>
 <h2>操作系统</h2>
@@ -422,16 +451,3 @@ public class YugongExampleOracleDataTranslator extends AbstractDataTranslator im
 </ol>
 <h3>对比模式(CHECK)</h3>
 <p>对比模式，即为对源库和目标库的数据进行一次全量对比，验证一下迁移结果. 对比模式为一种可选运行，做完全量/增量/自动模式后，可选择性的运行对比模式，来确保本次迁移的正确性.</p>
-<h2>测试数据</h2>
-<h3>性能测试</h3>
-<ol>
-<li>每批大小1000和2000区别不大，线程数20~30 tps变化不大. 建议配置为每批大小1000，extractor/applier线程数为20.</li>
-<li>100B大小，增量同步平均在2000tps左右，全量同步(select id&gt;? and rownum&lt;=xxx模式,支持断点)平均5000tps，全量同步(select(*)模式,不支持断点)平均30000tps</li>
-<li>2KB大小，增量同步平均在2000tps左右，全量同步(select id&gt;? and rownum&lt;=xxx模式,支持断点)平均为2800tps，全量同步(select /<strong>+parallel(t)</strong>/ (*)模式,不支持断点)平均9000tps.</li>
-<li>带blob/clob类型，2KB大小全量同步100tps，增量同步1000tps，增量比全量快的原因，主要是增量采用了多线程拉取。与不带blob/clob相比，全量为其1/20，增量为其1/2.</li>
-</ol>
-<h3>稳定性测试</h3>
-<ol>
-<li>测试方式：源库按照特定200tps频率持续造数据(I/U/D比例为10:10:1),持续运行48小时，监控整个运行状态.</li>
-<li>测试结果：总共同步3000w记录变更，整个jvm无内存泄漏，同步无中断，数据对比全通过</li>
-</ol></div>
