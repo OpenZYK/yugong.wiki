@@ -1,29 +1,29 @@
-<div class="iteye-blog-content-contain">
+<div class="iteye-blog-content-contain" style="font-size: 14px;">
 <ul>
-<li><a>环境要求</a></li>
+<li><a href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E7%8E%AF%E5%A2%83%E8%A6%81%E6%B1%82">环境要求</a></li>
 <ul>
-<li><a>操作系统</a></li>
-<li><a>数据库</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F">操作系统</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E6%95%B0%E6%8D%AE%E5%BA%93">数据库</a></li>
 </ul>
-<ul>
-<li><a>迁移方案</a></li>
-<li><a>部署</a></li>
-<ul>
-<li><a>下载</a></li>
-<li><a>目录结构</a></li>
-<li><a>修改配置</a></li>
-<li><a>启动停止</a></li>
-<li><a>查看日志</a></li>
-<li><a>切换流程</a></li>
-<li><a>自定义数据转换</a></li>
-<li><a>运行模式详细介绍</a></li>
-<ul>
-<li><a>MARK模式(MARK)</a></li>
-<li><a>CLEAR模式(CLEAR)</a></li>
-<li><a>全量模式(FULL)</a></li>
-<li><a>增量模式(INC)</a></li>
-<li><a>自动模式(ALL)</a></li>
-<li><a>对比模式(CHECK)</a></li>
+<ul >
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E8%BF%81%E7%A7%BB%E6%96%B9%E6%A1%88">迁移方案</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E9%83%A8%E7%BD%B2">部署</a></li>
+<ul >
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E4%B8%8B%E8%BD%BD">下载</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E7%9B%AE%E5%BD%95%E7%BB%93%E6%9E%84">目录结构</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E4%BF%AE%E6%94%B9%E9%85%8D%E7%BD%AE">修改配置</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E5%90%AF%E5%8A%A8%E5%81%9C%E6%AD%A2">启动停止</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E6%9F%A5%E7%9C%8B%E6%97%A5%E5%BF%97">查看日志</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E5%88%87%E6%8D%A2%E6%B5%81%E7%A8%8B">切换流程</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E8%87%AA%E5%AE%9A%E4%B9%89%E6%95%B0%E6%8D%AE%E8%BD%AC%E6%8D%A2">自定义数据转换</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E8%BF%90%E8%A1%8C%E6%A8%A1%E5%BC%8F%E8%AF%A6%E7%BB%86%E4%BB%8B%E7%BB%8D">运行模式详细介绍</a></li>
+<ul >
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-MARK%E6%A8%A1%E5%BC%8F%28MARK%29">MARK模式(MARK)</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-CLEAR%E6%A8%A1%E5%BC%8F%28CLEAR%29">CLEAR模式(CLEAR)</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E5%85%A8%E9%87%8F%E6%A8%A1%E5%BC%8F%28FULL%29">全量模式(FULL)</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E5%A2%9E%E9%87%8F%E6%A8%A1%E5%BC%8F%28INC%29">增量模式(INC)</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E8%87%AA%E5%8A%A8%E6%A8%A1%E5%BC%8F%28ALL%29">自动模式(ALL)</a></li>
+<li><a  href="https://github.com/alibaba/yugong/wiki/AdminGuide/_edit#%E6%84%9A%E5%85%AC%E4%BD%BF%E7%94%A8%E6%96%87%E6%A1%A3%28%E5%A4%96%E9%83%A8%E7%89%88%29-%E5%AF%B9%E6%AF%94%E6%A8%A1%E5%BC%8F%28CHECK%29">对比模式(CHECK)</a></li>
 </ul>
 </ul>
 </ul>
@@ -49,7 +49,6 @@ GRANT DROP ANY MATERIALIZED VIEW TO XXX;</pre>
 <li>全量迁移</li>
 <li>增量迁移</li>
 </ol>
-<p>&nbsp;</p>
 <p>过程描述：</p>
 <ol>
 <li>增量数据收集 (创建oracle表的增量物化视图)</li>
@@ -69,10 +68,8 @@ GRANT DROP ANY MATERIALIZED VIEW TO XXX;</pre>
 <p>下载后在yugong目录下，执行</p>
 <pre name="code" class="SHELL">mvn clean install -Dmaven.test.skip -Denv=release</pre>
 会在dist目录下生成yugong-x.y.z.tar.gz文件
-<p>&nbsp;</p>
 <h4>2. 二进制包下载</h4>
 <p>下载地址: <a href="https://github.com/alibaba/yugong/releases">https://github.com/alibaba/yugong/releases</a></p>
-<p>&nbsp;</p>
 <h2>目录结构</h2>
 <p>解压缩发布包后，可得如下目录结构：</p>
 <div>
