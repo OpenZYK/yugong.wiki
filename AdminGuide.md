@@ -459,7 +459,7 @@ public class YugongExampleOracleDataTranslator extends AbstractDataTranslator im
 </ol>
 <div>&nbsp;<strong>特别注意</strong><br />如果全量模式运行过程中，源库有变化时，不能保证源库最近变化的数据能同步到目标表，这时需要配合增量模式. 具体操作就是：在运行全量模式之前，先开启增量模式的记录日志功能，然后开启全量模式，完成后，再将最近变化的数据通过增量模式同步到目标表</div>
 <h3>增量模式(INC)</h3>
-<p>全量模式，顾名思议即为对源表增量变化的数据插入目标表，增量模式依赖记录日志功能.<br />目前增量模式的记录日志功能，是通过oracle的物化视图功能。</p>
+<p>增量模式，顾名思议即为对源表增量变化的数据插入目标表，增量模式依赖记录日志功能.<br />目前增量模式的记录日志功能，是通过oracle的物化视图功能。</p>
 <div>&nbsp;<strong>创建物化视图</strong><br /><pre name="code" class="java">CREATE MATERIALIZED VIEW LOG ON ${tableName} with primary key.</pre></div>
 <div>&nbsp;
 <ul>
